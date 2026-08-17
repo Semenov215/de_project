@@ -1,0 +1,40 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache / compilation files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Logs
+logs/
+*.log
+
+# DBT artifacts & user config
+dbt_transforms/target/
+dbt_transforms/dbt_packages/
+dbt_transforms/logs/
+dbt_transforms/.user.yml
+dbt_transforms/profiles.yml
+
+# Airflow / Local DB mounts
+airflow_db/
+
+# Environment / secret files
+.env
+.env.*
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*~
+.venv/
+logs/
+__pycache__/
+*.pyc

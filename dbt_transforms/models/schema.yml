@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_breweries
+    columns:
+      - name: brewery_id
+        tests:
+          - unique
+          - not_null
+
+  - name: fact_brewery_summary
+    columns:
+      - name: country
+        tests:
+          - not_null
